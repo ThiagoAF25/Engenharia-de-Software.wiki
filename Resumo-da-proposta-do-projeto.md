@@ -1,0 +1,2 @@
+Uma aplicação WEB/Móvel que possibilita o monitoramento geral das atividades do condomínio: Isto é CConnect.
+Visando facilitar uma série de interações, nosso app surge como uma ótima maneira de simplificar e agilizar multiplos processos dentro de um condomínio residencial.
