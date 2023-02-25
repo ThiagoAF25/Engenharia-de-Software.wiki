@@ -13,5 +13,6 @@
 * Colégio Visconde de Porto Seguro - Ensino Médio Técnico em Comércio Exterior (2016 - 2018)
 
 ## Idiomas
+* Português - Nativo
 * Inglês - Avançado 
 * Alemão - Intermediário
