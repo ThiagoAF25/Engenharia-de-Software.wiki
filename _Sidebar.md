@@ -1,6 +1,6 @@
 **1. Projeto**
 * [Home](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki)
-* [Resumo da proposta do projeto]()
+* [Resumo da proposta do projeto](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Resumo-da-proposta-do-projeto)
 
 **2. Equipe**
 * [Lucas Paulo da Rocha]()
