@@ -7,6 +7,7 @@
 * Desenvolvimento de jogos digitais
 * Desenvolvimento de softwares
 * Ciência de Dados
+* Computação Paralela
 * Machine Learning
 
 ## Formação Acadêmica
