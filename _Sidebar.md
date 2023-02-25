@@ -6,7 +6,7 @@
 * [Lucas Paulo da Rocha]()
 * [Luiz Octavio Tassinari Saraiva](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Luiz-Octavio-Tassinari-Saraiva)
 * [Thiago Aidar Figueiredo](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Thiago-Aidar-Figueiredo)
-* [Leonardo Pinheiro de Souza]()
+* [Leonardo Pinheiro de Souza](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Leonardo-Pinheiro-de-Souza)
 
 **3. Entregas**
 * [TG1 - Definição de demanda de desenvolvimento](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/TG1---Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento)
