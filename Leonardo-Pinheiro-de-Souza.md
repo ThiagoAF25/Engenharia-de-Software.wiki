@@ -11,7 +11,7 @@
 * Machine Learning
 
 ## Formação Acadêmica
-* Bacharelado em Ciência da Computação, Universidade Presbiteriana Mackenzie (2021 - 2022);
+* Bacharelado em Ciência da Computação, Universidade Presbiteriana Mackenzie (2021 - 2024);
 * Colégio Jardim São Paulo - Ensino Médio (2018 - 2020);
 
 ## Idiomas
