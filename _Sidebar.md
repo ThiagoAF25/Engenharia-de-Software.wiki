@@ -4,7 +4,7 @@
 
 **2. Equipe**
 * [Lucas Paulo da Rocha]()
-* [Luiz Octavio Tassinari Saraiva]()
+* [Luiz Octavio Tassinari Saraiva](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Luiz-Octavio-Tassinari-Saraiva)
 * [Thiago Aidar Figueiredo](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Thiago-Aidar-Figueiredo)
 * [Leonardo Pinheiro de Souza]()
 
