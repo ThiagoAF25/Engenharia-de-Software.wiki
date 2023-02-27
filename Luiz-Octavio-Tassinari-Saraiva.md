@@ -13,7 +13,7 @@
 * Banco de dados
 
 ## Formação Acadêmica
-* Bacharelado em Ciência da Computação, Universidade Presbiteriana Mackenzie (2021 - 2022);
+* Bacharelado em Ciência da Computação, Universidade Presbiteriana Mackenzie (2021 - 2023);
 * Bacharelado em Direito, Universidade Presbiteriana Mackenzie (2020/1 - 2020/2);
 * Ensino Médio - Colégio Magno
 * University of Missouri - Columbia High School Diploma
