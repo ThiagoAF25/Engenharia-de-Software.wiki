@@ -10,3 +10,4 @@
 
 **3. Entregas**
 * [TG1 - Definição de demanda de desenvolvimento](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/TG1---Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento)
+* [TG2 - Levantamento de requisitos](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/TG1---Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento)
