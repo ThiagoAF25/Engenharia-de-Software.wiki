@@ -13,3 +13,4 @@
 * [TG2 - Levantamento de requisitos](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/TG2---Levantamento-de-requisitos)
 * [TG3 - Modelagem de análise]()
      * [Diagrama - Casos de Uso](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Diagrama-de-Casos-de-Uso)
+     * [Diagrama - Classes]()
