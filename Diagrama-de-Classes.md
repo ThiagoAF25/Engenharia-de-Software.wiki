@@ -1,0 +1,1 @@
+![ClassDiagram1 1](https://github.com/ThiagoAF25/Engenharia-de-Software/assets/73042947/b5499e44-5655-4350-8fa8-089af947b9c1)
