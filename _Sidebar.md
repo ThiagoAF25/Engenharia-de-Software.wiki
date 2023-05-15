@@ -16,6 +16,6 @@
      * [Diagrama - Classes](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Diagrama-de-Classes)
      * [Diagrama - Sequência]()
      * [Diagrama - Modelo de domínio](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Modelo-de-Domínio-Negócio)
-     * [Especificação do Caso de Uso]()
+     * [Especificação do Caso de Uso](https://github.com/ThiagoAF25/Engenharia-de-Software/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 
 
