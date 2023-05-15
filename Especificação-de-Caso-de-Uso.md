@@ -60,7 +60,7 @@
     </tr>
     <tr>
       <td class="Especificação de caso de uso-cell"> </td>
-      <td class="-cell">5. O sistema adiciona na lista de residentes o morador escolhido. Caso de uso é encerrado.</td>
+      <td class="-cell">5. O sistema adiciona ou remove da lista de residentes o(s) morador(es) selecionado(s). Caso de uso é encerrado.</td>
     </tr>
     <tr>
       <td class="Especificação de caso de uso-cell"></td>
@@ -80,6 +80,30 @@
     </tr>
     <tr>
       <td class="Especificação de caso de uso-cell">2. O Usuário seleciona os moradores desejados e pressiona o botão </td>
+      <td class="-cell"> </td>
+    </tr>
+    <tr>
+      <td class="Especificação de caso de uso-cell"> </td>
+      <td class="-cell">3. O sistema volta ao passo 4 do fluxo principal</td>
+    </tr>
+    <tr>
+      <td class="Especificação de caso de uso-cell"></td>
+      <td class="-cell"></td>
+    </tr>
+    <tr>
+      <td class="Especificação de caso de uso-cell">Fluxo Alternativo: Remover residentes</td>
+      <td class="-cell"></td>
+    </tr>
+    <tr>
+      <td class="Especificação de caso de uso-cell">Ações do Ator</td>
+      <td class="-cell">Ações do Sistema</td>
+    </tr>
+    <tr>
+      <td class="Especificação de caso de uso-cell"> </td>
+      <td class="-cell">1. O sistema exibe os moradores atrelados à moradia selecionada.</td>
+    </tr>
+    <tr>
+      <td class="Especificação de caso de uso-cell">2. O Usuário seleciona os moradores e pressiona o botão </td>
       <td class="-cell"> </td>
     </tr>
     <tr class="lastRow">
