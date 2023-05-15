@@ -43,12 +43,12 @@
       <td class="-cell">Ações do Sistema</td>
     </tr>
     <tr>
-      <td class="Especificação de caso de uso-cell">1. O Representante do Condominio clica no botão </td>
+      <td class="Especificação de caso de uso-cell">1. O Representante do Condomínio clica no botão </td>
       <td class="-cell"> </td>
     </tr>
     <tr>
       <td class="Especificação de caso de uso-cell"> </td>
-      <td class="-cell">2. O Sistema apresenta 3 opções para adição de um residente: </td>
+      <td class="-cell">2. O Sistema apresenta 3 opções para adição de um residente: "Adicionar um residente via e-mail", "Acionar um residente via link" e "Excluir residente". </td>
     </tr>
     <tr>
       <td class="Especificação de caso de uso-cell">3. O Representante do Condominio escolhe a opção clicando na opção desejada</td>
@@ -103,7 +103,7 @@
       <td class="-cell">1. O sistema exibe os moradores atrelados à moradia selecionada.</td>
     </tr>
     <tr>
-      <td class="Especificação de caso de uso-cell">2. O Usuário seleciona os moradores e pressiona o botão </td>
+      <td class="Especificação de caso de uso-cell">2. O Usuário seleciona os moradores e pressiona o botão "Adicionar os residentes selecionados".</td>
       <td class="-cell"> </td>
     </tr>
     <tr class="lastRow">
