@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Usuário</td>
+        <td>Representante do Condomínio</td>
     </tr>
     <tr>
         <td>Sumário</td>
@@ -25,7 +25,7 @@
     </tr>
     <tr>
         <td>Pós-condição</td>
-        <td>Morador deve estar associado a uma moradia dentro do Condominio e deve ter permissão para adicionar outros moradores a sua moradia.</td>
+        <td>Morador deve estar associado a uma moradia dentro do Condomínio e deve ter permissão para adicionar outros moradores a sua moradia.</td>
     </tr>
     <tr>
         <td></td>
@@ -36,8 +36,8 @@
         <td></td>
     </tr>
     <tr>
-        <td>Ações do Ator</td>
-        <td>Ações do Sistema</td>
+        <td><b>Ações do Ator</b></td>
+        <td><b>Ações do Sistema</b></td>
     </tr>
     <tr>
         <td>1. O Representante do Condominio clica no botão &quot;Moradias&quot;</td>
@@ -48,7 +48,7 @@
         <td>2. O Sistema apresenta 2 opções: &quot;Adicionar residente&quot; e &quot;Excluir residente&quot;.</td>
     </tr>
     <tr>
-        <td>3. O representante do condominio escolhe a opção clicando na opção desejada</td>
+        <td>3. O Representante do Condominio escolhe a seleciona a opção &quot;Adicionar residente&quot;.</td>
         <td> </td>
     </tr>
     <tr>
@@ -64,24 +64,28 @@
         <td></td>
     </tr>
     <tr>
-        <td><b>Fluxo Alternativo: Adicionar mais participantes</b></td>
+        <td><b>Fluxo Alternativo: Excluir residente</b></td>
         <td></td>
     </tr>
     <tr>
-        <td>Ações do Ator</td>
-        <td>Ações do Sistema</td>
+        <td><b>Ações do Ator</b></td>
+        <td><b>Ações do Sistema</b></td>
+    </tr>
+    <tr>
+        <td>1.Representante do Condomínio seleciona &quot;Excluir residente&quot;.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>2. O Sistema apresenta a lista de residentes do condomínio.</td>
+    </tr>
+    <tr>
+        <td>3. O representante do condomínio seleciona os moradores e pressiona o botão &quot;Remover os residentes selecionados&quot;</td>
+        <td> </td>
     </tr>
     <tr>
         <td> </td>
-        <td>1. O sistema abre uma janela com a lista de residentes inseridos na moradia, perguntando se o usuário deseja inserir mais residentes</td>
-    </tr>
-    <tr>
-        <td>2. O representante do condomínio seleciona os moradores desejados e pressiona o botão &quot;Adicionar os residentes selecionados&quot;</td>
-        <td> </td>
-    </tr>
-    <tr>
-        <td> </td>
-        <td>3. O sistema volta ao passo 4 do fluxo principal</td>
+        <td>4. O sistema volta ao passo 4 do fluxo principal</td>
     </tr>
     <tr>
         <td></td>
@@ -92,8 +96,8 @@
         <td></td>
     </tr>
     <tr>
-        <td>Ações do Ator</td>
-        <td>Ações do Sistema</td>
+        <td><b>Ações do Ator</b></td>
+        <td><b>Ações do Sistema</b></td>
     </tr>
     <tr>
         <td> </td>
@@ -116,8 +120,8 @@
         <td></td>
     </tr>
     <tr>
-        <td>Ações do Ator</td>
-        <td>Ações do Sistema</td>
+        <td><b>Ações do Ator</b></td>
+        <td><b>Ações do Sistema</b></td>
     </tr>
     <tr>
         <td> </td>
@@ -125,6 +129,30 @@
     </tr>
     <tr>
         <td>2. O representante do condomínio clica no botão para copiar o link.</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>3. O sistema volta ao passo 4 do fluxo principal</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Fluxo Alternativo: Adicionar mais participantes</b></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><b>Ações do Ator</b></td>
+        <td><b>Ações do Sistema</b></td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>1. O sistema abre uma janela com a lista de residentes inseridos na moradia, perguntando se o usuário deseja inserir mais residentes</td>
+    </tr>
+    <tr>
+        <td>2. O representante do condomínio seleciona os moradores desejados e pressiona o botão &quot;Adicionar os residentes selecionados&quot;</td>
         <td> </td>
     </tr>
     <tr>
