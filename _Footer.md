@@ -1,1 +1,1 @@
- > Acesse pelo menu lateral as entregas.
+ > Pelo menu acima ou as opções presentes na lateral direita acesse as entregas referentes ao TG3.
