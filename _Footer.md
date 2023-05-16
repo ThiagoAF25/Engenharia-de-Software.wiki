@@ -1,0 +1,1 @@
+ > Acesse pelo menu lateral as entregas.
