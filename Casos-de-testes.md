@@ -1,6 +1,7 @@
 Grafo de Causa-Efeito
 
-![image](https://github.com/ThiagoAF25/Engenharia-de-Software/assets/83554105/3edab637-e41d-41cb-b29a-749bb69e8300)
+![image](https://github.com/ThiagoAF25/Engenharia-de-Software/assets/83554105/ff5875fa-fc35-40e6-968c-1ef38ba43ecf)
+
 
 Tabela De Decisão
 
